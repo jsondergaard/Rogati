@@ -41,7 +41,7 @@ const signalNames = {
 export const englishCopy: ConsentCopy = {
   regionLabel: "Storage choices",
   heading: "Storage in this browser",
-  body: "This site can store things in your browser it does not need to work. Whether it does is your choice, and the footer has the same choice again later.",
+  body: "This site can store things in your browser that it does not need to work. It is your choice, and you can change it at any time from the link in the footer.",
   accept: "Accept",
   reject: "Reject",
   preferences: "Choose in detail",
@@ -81,7 +81,7 @@ export const englishCopy: ConsentCopy = {
 export const danishCopy: ConsentCopy = {
   regionLabel: "Valg om lagring",
   heading: "Lagring i denne browser",
-  body: "Siden kan gemme ting i din browser, som den ikke skal bruge for at virke. Om den gør det, bestemmer du, og det samme valg står i bunden af siden senere.",
+  body: "Siden kan gemme ting i din browser, som den ikke skal bruge for at virke. Det bestemmer du, og du kan til enhver tid ændre valget via linket i bunden af siden.",
   accept: "Acceptér",
   reject: "Afvis",
   preferences: "Vælg i detaljer",
@@ -121,7 +121,7 @@ export const danishCopy: ConsentCopy = {
 export const swedishCopy: ConsentCopy = {
   regionLabel: "Val om lagring",
   heading: "Lagring i den här webbläsaren",
-  body: "Den här webbplatsen kan spara saker i din webbläsare som den inte behöver för att fungera. Om den gör det bestämmer du, och samma val finns i sidfoten senare.",
+  body: "Den här webbplatsen kan spara saker i din webbläsare som den inte behöver för att fungera. Det bestämmer du, och du kan när som helst ändra ditt val via länken i sidfoten.",
   accept: "Acceptera",
   reject: "Avvisa",
   preferences: "Välj i detalj",
@@ -161,7 +161,7 @@ export const swedishCopy: ConsentCopy = {
 export const norwegianCopy: ConsentCopy = {
   regionLabel: "Valg om lagring",
   heading: "Lagring i denne nettleseren",
-  body: "Dette nettstedet kan lagre ting i nettleseren din som det ikke trenger for å virke. Om det gjør det, bestemmer du, og det samme valget finnes i bunnteksten senere.",
+  body: "Dette nettstedet kan lagre ting i nettleseren din som det ikke trenger for å virke. Det bestemmer du, og du kan når som helst endre valget via lenken i bunnteksten.",
   accept: "Godta",
   reject: "Avvis",
   preferences: "Velg i detalj",
@@ -201,7 +201,7 @@ export const norwegianCopy: ConsentCopy = {
 export const germanCopy: ConsentCopy = {
   regionLabel: "Speicher-Einstellungen",
   heading: "Speicherung in diesem Browser",
-  body: "Diese Website kann Dinge in Ihrem Browser speichern, die sie zum Funktionieren nicht braucht. Ob sie das tut, entscheiden Sie, und dieselbe Wahl finden Sie später in der Fußzeile.",
+  body: "Diese Website kann Dinge in Ihrem Browser speichern, die sie zum Funktionieren nicht braucht. Das entscheiden Sie, und Sie können Ihre Wahl jederzeit über den Link in der Fußzeile ändern.",
   accept: "Akzeptieren",
   reject: "Ablehnen",
   preferences: "Im Detail wählen",
