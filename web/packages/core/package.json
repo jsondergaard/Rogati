@@ -1,6 +1,6 @@
 {
   "name": "@jsondergaard/rogati-core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Consent decisions for the browser: a synchronous gate that is denied until somebody says otherwise, with adapters for PostHog, Google Consent Mode, Plausible, Fathom and Meta Pixel.",
   "keywords": [
     "consent",

@@ -1,6 +1,6 @@
 {
   "name": "@jsondergaard/rogati-react",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Consent banner and preferences dialog for React, on top of @jsondergaard/rogati-core.",
   "keywords": [
     "consent",

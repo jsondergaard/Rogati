@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- The banner text says the choice can be changed from the footer link, in every language.
+
 ## 1.0.0
 
 First release.
